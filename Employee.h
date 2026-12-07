@@ -9,6 +9,7 @@ private:
 	string employeeNumber;
 	string hireDate;
 	static string checkedText(const string& value, const string& fieldName);
+
 public:
 	Employee(const string& name, const string& employeeNumber, const string& hireDate);
 

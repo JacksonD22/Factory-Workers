@@ -2,6 +2,8 @@
 #define PRODUCTIONWORKER_H
 #include "Employee.h"
 
+using namespace std;
+
 class ProductionWorker : public Employee {
 private:
 	int shift;

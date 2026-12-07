@@ -146,6 +146,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Employee.cpp" />
+    <ClCompile Include="main.cpp" />
     <ClCompile Include="ProductionWorker.cpp" />
     <ClCompile Include="ShiftSupervsior.cpp" />
     <ClCompile Include="TeamLeader.cpp" />

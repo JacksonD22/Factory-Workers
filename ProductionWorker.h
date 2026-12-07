@@ -10,7 +10,7 @@ private:
 	static double checkedRate(double value);
 
 public:
-	ProductionWorker(const string& name, string& employeeNumber, string& hireDate, int shift, double hourlyRate);
+	ProductionWorker(const string& name, const string& employeeNumber, const string& hireDate, int shift, double hourlyRate);
 
 	int getShift() const;
 	double getHourlyRate() const;
